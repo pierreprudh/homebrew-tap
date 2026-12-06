@@ -1,6 +1,6 @@
 cask "token-usage-island" do
-  version "1.5.2"
-  sha256 "3b1eee257a2887a6584f72e1a23025851c36a8ab71bb459fb43211571ceabf07"
+  version "1.6.0"
+  sha256 "67b10ca647e6c8b562a7307fe4f8f0bc112fce3e94c3ac5aa139d2fdafdf0b27"
 
   url "https://github.com/pierreprudh/token-usage-island/releases/download/v#{version}/TokenUsageIsland-#{version}.zip"
   name "Token Usage Island"
